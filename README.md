@@ -3,7 +3,6 @@
 PhD student at **INHA University** and full-stack developer from Samarkand, Uzbekistan.
 
 - 🚀 Currently building **LinguaUp** — an English learning platform (A1–C1)
-- 🎓 Learning at **School 21** / **42** peer-to-peer programming school
 - 🌱 Interested in EdTech, web development and AI
 
 ### 🛠 Tech stack
